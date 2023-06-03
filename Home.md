@@ -22,6 +22,7 @@ You should read and follow the [Design Guideline](https://developer.android.com/
 ## Use the plugin (GDscript)
 
 1. Get the reference of plugin
+
 I would create all these sample code in Godot Singleton.
 ```GDscript
 var GIAR
@@ -95,4 +96,13 @@ get_node("/root/GodotInAppReviews").request_review_info()
 
 get_node("/root/GodotInAppReviews").launch_review_flow()
 
+```
+
+## Debugging
+
+using adb logcat
+``` bash
+@ECHO OFF
+cd /d "path\to\your\android\sdk"
+adb logcat -v time GodotInAppReviews:* godot:* mono:* *:S
 ```
