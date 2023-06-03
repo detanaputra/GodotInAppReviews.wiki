@@ -103,6 +103,6 @@ get_node("/root/GodotInAppReviews").launch_review_flow()
 using adb logcat
 ``` bash
 @ECHO OFF
-cd /d "path\to\your\android\sdk"
+cd "path\to\your\android\sdk"
 adb logcat -v time GodotInAppReviews:* godot:* mono:* *:S
 ```
