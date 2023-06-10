@@ -17,7 +17,9 @@ and also has 2 callback signals.
 1. _request_reviewinfo_completed(success)
 2. _launch_reviewflow_completed(success)
 
-You should read and follow the [Design Guideline](https://developer.android.com/guide/playcore/in-app-review#design-guidelines) and [When to Request Review Flow](https://developer.android.com/guide/playcore/in-app-review#when-to-request) before proceeding.
+Note: the success callback parameter doesn't mean that the review window has shown or not. If the user has already given a review or rating, the request review info will return true and launch review flow will also return true in every method call.
+
+You should read the [Design Guideline](https://developer.android.com/guide/playcore/in-app-review#design-guidelines) and [When to Request Review Flow](https://developer.android.com/guide/playcore/in-app-review#when-to-request) before proceeding.
 
 ## Use the plugin (GDscript)
 
